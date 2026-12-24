@@ -1,6 +1,6 @@
 # Partixel
 
-**🔗 Live Demo:** https://partixel-gl17mb190-suzie9880s-projects.vercel.app/
+**🔗 Live Demo:** https://partixel.vercel.app/
 
 ## Demo
 
